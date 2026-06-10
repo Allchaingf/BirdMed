@@ -7,18 +7,62 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3AC4A0C92FC861F6003F2BE2 /* BirdMedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A0C82FC861F6003F2BE2 /* BirdMedApp.swift */; };
-		3AC4A0CB2FC861F6003F2BE2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A0CA2FC861F6003F2BE2 /* ContentView.swift */; };
+		3A60AD512FD993E300B93705 /* codemagic.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 3A60AD502FD993E300B93705 /* codemagic.yaml */; };
 		3AC4A0CD2FC861FA003F2BE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A0CC2FC861FA003F2BE2 /* Assets.xcassets */; };
 		3AC4A0D02FC861FA003F2BE2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A0CF2FC861FA003F2BE2 /* Preview Assets.xcassets */; };
+		3AC4C0012FC861FA003F2BE2 /* BirdMedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0012FC861FA003F2BE2 /* BirdMedApp.swift */; };
+		3AC4C0022FC861FA003F2BE2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0022FC861FA003F2BE2 /* ContentView.swift */; };
+		3AC4C0032FC861FA003F2BE2 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0032FC861FA003F2BE2 /* DesignSystem.swift */; };
+		3AC4C0042FC861FA003F2BE2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0042FC861FA003F2BE2 /* Models.swift */; };
+		3AC4C0052FC861FA003F2BE2 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0052FC861FA003F2BE2 /* DataStore.swift */; };
+		3AC4C0062FC861FA003F2BE2 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0062FC861FA003F2BE2 /* SplashView.swift */; };
+		3AC4C0072FC861FA003F2BE2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0072FC861FA003F2BE2 /* OnboardingView.swift */; };
+		3AC4C0082FC861FA003F2BE2 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0082FC861FA003F2BE2 /* MainTabView.swift */; };
+		3AC4C0092FC861FA003F2BE2 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0092FC861FA003F2BE2 /* DashboardView.swift */; };
+		3AC4C00A2FC861FA003F2BE2 /* BirdGroupsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00A2FC861FA003F2BE2 /* BirdGroupsView.swift */; };
+		3AC4C00B2FC861FA003F2BE2 /* CoopsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00B2FC861FA003F2BE2 /* CoopsView.swift */; };
+		3AC4C00C2FC861FA003F2BE2 /* VaccinationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00C2FC861FA003F2BE2 /* VaccinationView.swift */; };
+		3AC4C00D2FC861FA003F2BE2 /* MedicationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00D2FC861FA003F2BE2 /* MedicationsView.swift */; };
+		3AC4C00E2FC861FA003F2BE2 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00E2FC861FA003F2BE2 /* CalendarView.swift */; };
+		3AC4C00F2FC861FA003F2BE2 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B00F2FC861FA003F2BE2 /* TasksView.swift */; };
+		3AC4C0102FC861FA003F2BE2 /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0102FC861FA003F2BE2 /* AlertsView.swift */; };
+		3AC4C0112FC861FA003F2BE2 /* RecommendationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0112FC861FA003F2BE2 /* RecommendationsView.swift */; };
+		3AC4C0122FC861FA003F2BE2 /* NotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0122FC861FA003F2BE2 /* NotesView.swift */; };
+		3AC4C0132FC861FA003F2BE2 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0132FC861FA003F2BE2 /* ReportsView.swift */; };
+		3AC4C0142FC861FA003F2BE2 /* ExpensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0142FC861FA003F2BE2 /* ExpensesView.swift */; };
+		3AC4C0152FC861FA003F2BE2 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0152FC861FA003F2BE2 /* HistoryView.swift */; };
+		3AC4C0162FC861FA003F2BE2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4B0162FC861FA003F2BE2 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		3A60AD502FD993E300B93705 /* codemagic.yaml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.yaml; path = codemagic.yaml; sourceTree = "<group>"; };
 		3AC4A0C52FC861F6003F2BE2 /* BirdMed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BirdMed.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3AC4A0C82FC861F6003F2BE2 /* BirdMedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirdMedApp.swift; sourceTree = "<group>"; };
-		3AC4A0CA2FC861F6003F2BE2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3AC4A0CC2FC861FA003F2BE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3AC4A0CF2FC861FA003F2BE2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3AC4A0D62FC8620A003F2BE2 /* BirdMed.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BirdMed.entitlements; sourceTree = "<group>"; };
+		3AC4A0D72FC8620F003F2BE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3AC4B0012FC861FA003F2BE2 /* BirdMedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirdMedApp.swift; sourceTree = "<group>"; };
+		3AC4B0022FC861FA003F2BE2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3AC4B0032FC861FA003F2BE2 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		3AC4B0042FC861FA003F2BE2 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3AC4B0052FC861FA003F2BE2 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		3AC4B0062FC861FA003F2BE2 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3AC4B0072FC861FA003F2BE2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		3AC4B0082FC861FA003F2BE2 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3AC4B0092FC861FA003F2BE2 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3AC4B00A2FC861FA003F2BE2 /* BirdGroupsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirdGroupsView.swift; sourceTree = "<group>"; };
+		3AC4B00B2FC861FA003F2BE2 /* CoopsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoopsView.swift; sourceTree = "<group>"; };
+		3AC4B00C2FC861FA003F2BE2 /* VaccinationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaccinationView.swift; sourceTree = "<group>"; };
+		3AC4B00D2FC861FA003F2BE2 /* MedicationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationsView.swift; sourceTree = "<group>"; };
+		3AC4B00E2FC861FA003F2BE2 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		3AC4B00F2FC861FA003F2BE2 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		3AC4B0102FC861FA003F2BE2 /* AlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		3AC4B0112FC861FA003F2BE2 /* RecommendationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationsView.swift; sourceTree = "<group>"; };
+		3AC4B0122FC861FA003F2BE2 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
+		3AC4B0132FC861FA003F2BE2 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		3AC4B0142FC861FA003F2BE2 /* ExpensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesView.swift; sourceTree = "<group>"; };
+		3AC4B0152FC861FA003F2BE2 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		3AC4B0162FC861FA003F2BE2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -35,6 +79,7 @@
 		3AC4A0BC2FC861F6003F2BE2 = {
 			isa = PBXGroup;
 			children = (
+				3A60AD502FD993E300B93705 /* codemagic.yaml */,
 				3AC4A0C72FC861F6003F2BE2 /* BirdMed */,
 				3AC4A0C62FC861F6003F2BE2 /* Products */,
 			);
@@ -51,8 +96,30 @@
 		3AC4A0C72FC861F6003F2BE2 /* BirdMed */ = {
 			isa = PBXGroup;
 			children = (
-				3AC4A0C82FC861F6003F2BE2 /* BirdMedApp.swift */,
-				3AC4A0CA2FC861F6003F2BE2 /* ContentView.swift */,
+				3AC4B0012FC861FA003F2BE2 /* BirdMedApp.swift */,
+				3AC4B0022FC861FA003F2BE2 /* ContentView.swift */,
+				3AC4B0032FC861FA003F2BE2 /* DesignSystem.swift */,
+				3AC4B0042FC861FA003F2BE2 /* Models.swift */,
+				3AC4B0052FC861FA003F2BE2 /* DataStore.swift */,
+				3AC4B0062FC861FA003F2BE2 /* SplashView.swift */,
+				3AC4B0072FC861FA003F2BE2 /* OnboardingView.swift */,
+				3AC4B0082FC861FA003F2BE2 /* MainTabView.swift */,
+				3AC4B0092FC861FA003F2BE2 /* DashboardView.swift */,
+				3AC4B00A2FC861FA003F2BE2 /* BirdGroupsView.swift */,
+				3AC4B00B2FC861FA003F2BE2 /* CoopsView.swift */,
+				3AC4B00C2FC861FA003F2BE2 /* VaccinationView.swift */,
+				3AC4B00D2FC861FA003F2BE2 /* MedicationsView.swift */,
+				3AC4B00E2FC861FA003F2BE2 /* CalendarView.swift */,
+				3AC4B00F2FC861FA003F2BE2 /* TasksView.swift */,
+				3AC4B0102FC861FA003F2BE2 /* AlertsView.swift */,
+				3AC4B0112FC861FA003F2BE2 /* RecommendationsView.swift */,
+				3AC4B0122FC861FA003F2BE2 /* NotesView.swift */,
+				3AC4B0132FC861FA003F2BE2 /* ReportsView.swift */,
+				3AC4B0142FC861FA003F2BE2 /* ExpensesView.swift */,
+				3AC4B0152FC861FA003F2BE2 /* HistoryView.swift */,
+				3AC4B0162FC861FA003F2BE2 /* SettingsView.swift */,
+				3AC4A0D72FC8620F003F2BE2 /* Info.plist */,
+				3AC4A0D62FC8620A003F2BE2 /* BirdMed.entitlements */,
 				3AC4A0CC2FC861FA003F2BE2 /* Assets.xcassets */,
 				3AC4A0CE2FC861FA003F2BE2 /* Preview Content */,
 			);
@@ -125,6 +192,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A60AD512FD993E300B93705 /* codemagic.yaml in Resources */,
 				3AC4A0D02FC861FA003F2BE2 /* Preview Assets.xcassets in Resources */,
 				3AC4A0CD2FC861FA003F2BE2 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +205,28 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AC4A0CB2FC861F6003F2BE2 /* ContentView.swift in Sources */,
-				3AC4A0C92FC861F6003F2BE2 /* BirdMedApp.swift in Sources */,
+				3AC4C0012FC861FA003F2BE2 /* BirdMedApp.swift in Sources */,
+				3AC4C0022FC861FA003F2BE2 /* ContentView.swift in Sources */,
+				3AC4C0032FC861FA003F2BE2 /* DesignSystem.swift in Sources */,
+				3AC4C0042FC861FA003F2BE2 /* Models.swift in Sources */,
+				3AC4C0052FC861FA003F2BE2 /* DataStore.swift in Sources */,
+				3AC4C0062FC861FA003F2BE2 /* SplashView.swift in Sources */,
+				3AC4C0072FC861FA003F2BE2 /* OnboardingView.swift in Sources */,
+				3AC4C0082FC861FA003F2BE2 /* MainTabView.swift in Sources */,
+				3AC4C0092FC861FA003F2BE2 /* DashboardView.swift in Sources */,
+				3AC4C00A2FC861FA003F2BE2 /* BirdGroupsView.swift in Sources */,
+				3AC4C00B2FC861FA003F2BE2 /* CoopsView.swift in Sources */,
+				3AC4C00C2FC861FA003F2BE2 /* VaccinationView.swift in Sources */,
+				3AC4C00D2FC861FA003F2BE2 /* MedicationsView.swift in Sources */,
+				3AC4C00E2FC861FA003F2BE2 /* CalendarView.swift in Sources */,
+				3AC4C00F2FC861FA003F2BE2 /* TasksView.swift in Sources */,
+				3AC4C0102FC861FA003F2BE2 /* AlertsView.swift in Sources */,
+				3AC4C0112FC861FA003F2BE2 /* RecommendationsView.swift in Sources */,
+				3AC4C0122FC861FA003F2BE2 /* NotesView.swift in Sources */,
+				3AC4C0132FC861FA003F2BE2 /* ReportsView.swift in Sources */,
+				3AC4C0142FC861FA003F2BE2 /* ExpensesView.swift in Sources */,
+				3AC4C0152FC861FA003F2BE2 /* HistoryView.swift in Sources */,
+				3AC4C0162FC861FA003F2BE2 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,11 +352,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BirdMed/BirdMed.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BirdMed/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BirdMed/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow BirdMed to access your camera to add photos to notes";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow BirdMed to access your photo library to add images to notes";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -279,7 +371,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.climatewheather.BirdMed;
+				PRODUCT_BUNDLE_IDENTIFIER = com.medbird.BirdMed;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -292,11 +384,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BirdMed/BirdMed.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BirdMed/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BirdMed/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow BirdMed to access your camera to add photos to notes";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow BirdMed to access your photo library to add images to notes";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -307,7 +403,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.climatewheather.BirdMed;
+				PRODUCT_BUNDLE_IDENTIFIER = com.medbird.BirdMed;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
